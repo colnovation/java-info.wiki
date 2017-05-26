@@ -3,7 +3,7 @@ With the advancement in technology, the number of blogs and websites are increas
 However, there are many people who take SSL certificates to be a costly affair and have myths related to it. So, take a look on some of the myths related to SSL certificates. 
 
 **1: SSL Certificates are Expensive to Afford:**
-The different hosting service provider provides SSL layer at different prices. GoDaddy is renowned for offering best web services at reliable cost. Even in the case of SSL, it serves its customers with best and most secure layer for their website. GoDaddy SSL coupon is also available whenever you go for purchasing the certificate for your website. Talking about the cost price, a basic SSL certificate will cost you a few dollars charge per year. This price is excluding the dedicated IP which if selected will cost you a bit more. 
+The different hosting service provider provides SSL layer at different prices. GoDaddy is renowned for offering best web services at reliable cost. Even in the case of SSL, it serves its customers with best and most secure layer for their website. [Godaddy SSL coupon](https://buyerlinkage.com/godaddy-ssl-coupon/) is also available whenever you go for purchasing the certificate for your website. Talking about the cost price, a basic SSL certificate will cost you a few dollars charge per year. This price is excluding the dedicated IP which if selected will cost you a bit more. 
 
 The use of SSL layer gets a boost after many social platforms made it compulsory to use SSL for their mobile applications. 
 
